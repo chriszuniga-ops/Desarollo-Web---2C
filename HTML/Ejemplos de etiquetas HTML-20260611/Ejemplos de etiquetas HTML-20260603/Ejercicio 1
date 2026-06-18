@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Café Aroma</title>
+</head>
+<body>
+
+    <!-- Encabezado principal del sitio -->
+    <header>
+        <h1>Café Aroma ☕</h1>
+        <p>El mejor lugar para disfrutar café de calidad y deliciosos postres.</p>
+    </header>
+
+    <hr>
+
+    <nav>
+        <a href="#inicio">Inicio</a> |
+        <a href="#menu">Menú</a> |
+        <a href="#promociones">Promociones</a> |
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+
+        <section id="inicio">
+            <h2>Bienvenidos</h2>
+
+            <p>
+                En Café Aroma ofrecemos una experiencia única para los amantes
+                del café. Nuestros productos son preparados con ingredientes
+                frescos y de alta calidad.
+            </p>
+
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+                 alt="Taza de café"
+                 width="300">
+
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"
+                 alt="Cafetería"
+                 width="300">
+        </section>
+
+        <br>
+
+        <!-- Sección de productos y servicios -->
+        <section id="menu">
+            <h2>Menú Principal</h2>
+
+            <h3>Bebidas más populares</h3>
+
+            <ul>
+                <li>Cappuccino</li>
+                <li>Latte</li>
+                <li>Espresso</li>
+                <li>Mocaccino</li>
+            </ul>
+
+            <h3>Pasos para realizar un pedido</h3>
+
+            <ol>
+                <li>Elegir bebida o postre.</li>
+                <li>Realizar el pedido en caja.</li>
+                <li>Esperar la preparación.</li>
+                <li>Disfrutar del producto.</li>
+            </ol>
+        </section>
+
+        <section id="promociones">
+            <h2>Promociones y Precios</h2>
+
+            <p>
+                Estas son algunas de nuestras bebidas favoritas y sus precios
+                actuales.
+            </p>
+
+            <table border="1">
+                <tr>
+                    <th>Producto</th>
+                    <th>Tamaño</th>
+                    <th>Precio</th>
+                </tr>
+                <tr>
+                    <td>Cappuccino</td>
+                    <td>Mediano</td>
+                    <td>₡1800</td>
+                </tr>
+                <tr>
+                    <td>Latte</td>
+                    <td>Grande</td>
+                    <td>₡2200</td>
+                </tr>
+                <tr>
+                    <td>Espresso</td>
+                    <td>Pequeño</td>
+                    <td>₡1200</td>
+                </tr>
+                <tr>
+                    <td>Mocaccino</td>
+                    <td>Grande</td>
+                    <td>₡2500</td>
+                </tr>
+            </table>
+
+            <p>
+                Visítanos durante la semana para aprovechar descuentos
+                especiales en bebidas seleccionadas.
+            </p>
+        </section>
+
+    </main>
+
+    <footer id="contacto">
+        <h2>Contacto</h2>
+
+        <p>
+            Correo: info@cafearoma.com <br>
+            Teléfono: 2222-2222
+        </p>
+
+        <p>&copy; 2026 Café Aroma. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

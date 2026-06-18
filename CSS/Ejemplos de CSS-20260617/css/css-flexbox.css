@@ -1,0 +1,91 @@
+body {
+    font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f5f7fc;
+    margin: 0;
+}
+
+/* Barra de navegación */
+.navbar {
+    background-color: #1e2a3e;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+/* Logo */
+.logo {
+    color: white;
+    font-weight: bold;
+}
+
+/* Links */
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Icono usuario */
+.user-icon {
+    color: white;
+    font-size: 20px;
+}
+
+/* Main */
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+}
+
+/* Tarjeta */
+.profile-card {
+    background-color: white;
+    border-radius: 20px;
+    max-width: 450px;
+    width: 100%;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* Imagen */
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+
+/* Grupo de botones */
+.button-group {
+    display: flex;
+    gap: 10px;
+}
+
+/* Estadísticas */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    text-align: center;
+    color: #7a8ca5;
+    padding: 20px;
+}
